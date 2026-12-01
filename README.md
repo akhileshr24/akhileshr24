@@ -78,24 +78,29 @@ I'm **Akhilesh R**, a final-year Computer Science student and aspiring **AI Engi
 </div>
 
 ---
+## Engineering Highlights
 
-## 🧠 How My RAG Systems Work
+### SupportPilot: Agent Workflow
 
 ```mermaid
 flowchart LR
-    A[📄 Documents] --> B[Chunking]
-    B --> C[Embeddings]
-    C --> D[(Vector DB)]
-    Q[❓ User Query] --> E[Dense Search]
-    Q --> F[BM25 Search]
-    D --> E
-    E --> G[Reciprocal Rank Fusion]
-    F --> G
-    G --> H[Cross-Encoder Rerank]
-    H --> I[LLM Answer]
-    I --> J[✅ Cited Response]
+    Q[Question] --> R[Classify and route by department]
+    R --> P[Retrieve from the department's Pinecone namespace]
+    P --> G{Is the evidence good enough?}
+    G -- Yes --> A[Final answer]
+    G -- No --> W[Rewrite query, bounded retries]
+    W --> P
+    W -. still insufficient .-> T[Tavily web search fallback]
+    T --> A
 ```
 
+### Retrieval Evaluation
+
+| Project | Retrieval method | nDCG@5 | Evaluation set |
+|---|---|---|---|
+| **ResearchAI** | Dense + BM25 merged with RRF, then cross-encoder reranking | **0.807** | 17 manually graded questions |
+
+Measured with Precision@K, Recall@K, MRR, and nDCG.
 ---
 
 ## 🚀 Featured Projects
