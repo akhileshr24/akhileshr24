@@ -27,8 +27,8 @@
     <!-- Greeting banner -->
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.004;0.02;1" dur="24s" repeatCount="indefinite"/>
-      <text x="34" y="86" font-family="'Segoe UI',Helvetica,Arial,'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Namaste 🙏</text>
-      <text x="34" y="108" font-size="13" fill="#64748B">AI engineering portfolio</text>
+      <text x="34" y="86" font-family="'Segoe UI',Helvetica,Arial,'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">WELCOME TO TERMINAL</text>
+      <text x="34" y="108" font-size="13" fill="#64748B">plugins injected in terminal..</text>
       <rect x="34" y="118" width="120" height="2" rx="1" fill="#38BDF8"/>
     </g>
 
