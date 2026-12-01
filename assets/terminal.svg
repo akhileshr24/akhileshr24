@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-label="Terminal welcoming visitors to Akhilesh's GitHub">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <clipPath id="k1"><rect x="34" y="85" height="20" width="0">
+      <animate attributeName="width" values="0;0;390;390" keyTimes="0;0.03;0.13;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k2"><rect x="34" y="143" height="20" width="0">
+      <animate attributeName="width" values="0;0;72;72" keyTimes="0;0.18;0.21;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k3"><rect x="34" y="201" height="20" width="0">
+      <animate attributeName="width" values="0;0;126;126" keyTimes="0;0.26;0.31;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k4"><rect x="34" y="259" height="20" width="0">
+      <animate attributeName="width" values="0;0;135;135" keyTimes="0;0.36;0.42;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k5"><rect x="34" y="317" height="20" width="0">
+      <animate attributeName="width" values="0;0;72;72" keyTimes="0;0.47;0.50;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <!-- Window -->
+  <rect x="10" y="10" width="880" height="410" rx="12" fill="url(#win)" stroke="#1F2937" stroke-width="2"/>
+  <path d="M10 46 V22 a12 12 0 0 1 12 -12 H878 a12 12 0 0 1 12 12 V46 Z" fill="#111827"/>
+  <circle cx="34" cy="28" r="6" fill="#F87171"/>
+  <circle cx="54" cy="28" r="6" fill="#FBBF24"/>
+  <circle cx="74" cy="28" r="6" fill="#34D399"/>
+  <text x="450" y="33" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#94A3B8">akhilesh@github: ~</text>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14">
+    <!-- Whole terminal fades out before the loop restarts -->
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.92;0.97;1" dur="20s" repeatCount="indefinite"/>
+
+    <!-- 1: welcome -->
+    <text x="34" y="100" clip-path="url(#k1)"><tspan fill="#34D399">$</tspan><tspan fill="#E2E8F0"> echo "hello, welcome to Akhilesh's GitHub"</tspan></text>
+    <rect y="86" width="8" height="16" fill="#38BDF8" opacity="0">
+      <animate attributeName="x" values="34;34;424;424" keyTimes="0;0.03;0.13;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.03;0.132;1" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <text x="34" y="124" fill="#38BDF8" font-weight="700" opacity="0">hello, welcome to Akhilesh’s GitHub
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.14;0.152;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- 2: whoami -->
+    <text x="34" y="158" clip-path="url(#k2)"><tspan fill="#34D399">$</tspan><tspan fill="#E2E8F0"> whoami</tspan></text>
+    <rect y="144" width="8" height="16" fill="#38BDF8" opacity="0">
+      <animate attributeName="x" values="34;34;106;106" keyTimes="0;0.18;0.21;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.18;0.212;1" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <text x="34" y="182" fill="#E2E8F0" opacity="0">Akhilesh R<tspan fill="#64748B" dx="10">|</tspan><tspan dx="10" fill="#A78BFA">Aspiring AI Engineer</tspan><tspan fill="#64748B" dx="10">|</tspan><tspan dx="10">India</tspan>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.22;0.232;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- 3: ls projects/ -->
+    <text x="34" y="216" clip-path="url(#k3)"><tspan fill="#34D399">$</tspan><tspan fill="#E2E8F0"> ls projects/</tspan></text>
+    <rect y="202" width="8" height="16" fill="#38BDF8" opacity="0">
+      <animate attributeName="x" values="34;34;160;160" keyTimes="0;0.26;0.31;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.26;0.312;1" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <text x="34" y="240" opacity="0"><tspan fill="#A78BFA">SupportPilot</tspan><tspan fill="#38BDF8" dx="24">ResearchAI</tspan><tspan fill="#34D399" dx="24">pdf-chat</tspan><tspan fill="#FBBF24" dx="24">qwen-coder-chat</tspan>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.32;0.332;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- 4: cat focus.txt -->
+    <text x="34" y="274" clip-path="url(#k4)"><tspan fill="#34D399">$</tspan><tspan fill="#E2E8F0"> cat focus.txt</tspan></text>
+    <rect y="260" width="8" height="16" fill="#38BDF8" opacity="0">
+      <animate attributeName="x" values="34;34;169;169" keyTimes="0;0.36;0.42;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.36;0.422;1" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <text x="34" y="298" fill="#E2E8F0" opacity="0">LLM applications · Hybrid RAG · Agentic AI with LangGraph · FastAPI
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.43;0.442;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- 5: status -->
+    <text x="34" y="332" clip-path="url(#k5)"><tspan fill="#34D399">$</tspan><tspan fill="#E2E8F0"> status</tspan></text>
+    <rect y="318" width="8" height="16" fill="#38BDF8" opacity="0">
+      <animate attributeName="x" values="34;34;106;106" keyTimes="0;0.47;0.50;1" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.47;0.502;1" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.51;0.522;1" dur="20s" repeatCount="indefinite"/>
+      <circle cx="40" cy="351" r="5" fill="#34D399">
+        <animate attributeName="r" values="4;6;4" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="54" y="356" fill="#34D399">open to internships and roles</text>
+    </g>
+
+    <!-- Final prompt with blinking cursor -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.55;0.552;1" dur="20s" repeatCount="indefinite"/>
+      <text x="34" y="400" fill="#34D399">$</text>
+      <rect x="52" y="386" width="8" height="16" fill="#38BDF8">
+        <animate attributeName="opacity" calcMode="discrete" values="1;0;1" keyTimes="0;0.5;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
