@@ -1,215 +1,191 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Akhilesh R - AI Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Akhilesh R - Aspiring AI Engineer" />
+
+**Aspiring AI Engineer** focused on LLM applications, retrieval systems, and backend engineering
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhilesh-r-a4aa86294/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akhileshr1004@gmail.com)
+![Location](https://img.shields.io/badge/India-0891B2?style=flat-square)
+![Status](https://img.shields.io/badge/Open%20to-Internships%20%26%20Roles-0D9488?style=flat-square)
 
 <br/>
 
-<img src="https://img.shields.io/badge/OPEN%20TO-AI%20ENGINEER%20ROLES-0D9488?style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/akhileshr24?style=for-the-badge&logo=github&color=6366f1&label=FOLLOWERS" />
-<img src="https://img.shields.io/badge/BASED%20IN-CHENNAI%2C%20INDIA-0891B2?style=for-the-badge" />
+<img src="./assets/terminal.svg" width="90%" alt="Terminal overview of Akhilesh R" />
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/akhilesh-r-a4aa86294/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/akhileshr24?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+
+**FEATURED SOLUTION**
+
+**SupportPilot**
+
+Enterprise agentic RAG copilot answering internal support questions across IT, HR, Finance, and Legal
+
+[![View project](https://img.shields.io/badge/View%20Project-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/SupportPilot)
+
+</td>
+<td align="center" width="33%" valign="top">
+
+**PUBLICATION**
+
+**IEEE Conference Paper**
+
+Co-author of the KEPChain blockchain voting system paper, presented at CI2A-2026
+
+[![Read paper](https://img.shields.io/badge/Read%20Paper-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11577061)
+
+</td>
+<td align="center" width="33%" valign="top">
+
+**EXPERIENCE**
+
+**IT Intern, HPCL**
+
+PM Internship Scheme, Hindustan Petroleum Corporation Limited, Chennai
+
+![Aug 2026](https://img.shields.io/badge/Aug%202026-6%20months-0D9488?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<sub>**More projects:** [ResearchAI](https://github.com/akhileshr24/researchAi) · [PDF Chat](https://github.com/akhileshr24/pdf-chat) · [Qwen Coder Chat](https://github.com/akhileshr24/qwen-coder-chat)</sub>
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-I'm **Akhilesh R**, a final-year Computer Science student and aspiring **AI Engineer**. I build practical AI systems that go beyond a single API call: document ingestion, hybrid retrieval, agent workflows, and measurable evaluation.
+Computer Science and Engineering graduate specializing in **Generative AI, Large Language Models, and Agentic AI systems**. I build end-to-end AI applications that solve real-world problems, with an emphasis on scalable, reliable, and evaluation-driven design.
 
 | | |
 |---|---|
-| 🔭 **Focus** | Agentic AI, RAG architecture, LLM applications, backend engineering |
-| 🧱 **Background** | Full-stack (Node.js, React, Next.js), now extended into AI / LLM systems |
-| 📏 **Approach** | Measure retrieval quality (Precision@K, Recall@K, MRR, nDCG) instead of guessing |
-| 🎯 **Goal** | Junior AI Engineer / AI Developer role |
+| **Retrieval** | Hybrid RAG, semantic search, BM25, Reciprocal Rank Fusion, cross-encoder reranking |
+| **Agents** | Agentic workflows with LangGraph, MCP (basics) |
+| **Data** | Document processing and ingestion |
+| **Evaluation** | Retrieval evaluation and quality measurement |
+| **Backend** | Python, FastAPI |
+| **DevOps** | Docker, Git |
+| **Cloud** | Cloud fundamentals (basics) |
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-<div align="center">
-
-**Languages**<br/><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-
-<br/><br/>
-
-**Backend & Frameworks**<br/><br/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-
-<br/><br/>
-
-**AI / LLM Engineering**<br/><br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-6C43C7?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hybrid%20Search-0D9488?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Reranking-9333EA?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OpenAI--compatible%20APIs-412991?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-
-<br/><br/>
-
-**Vector DBs & Tools** (used in my projects)<br/><br/>
-<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Qdrant-DC382D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
+| | |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| **Backend & Web** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
+| **AI / LLM** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-6C43C7?style=flat-square&logo=langchain&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+| **Data & DevOps** | ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![DevOps](https://img.shields.io/badge/DevOps-0891B2?style=flat-square) |
+| **Familiar with** | ![MCP](https://img.shields.io/badge/MCP-basics-0D9488?style=flat-square) ![Cloud](https://img.shields.io/badge/Cloud-basics-0891B2?style=flat-square) |
 
 ---
-## Engineering Highlights
 
-### SupportPilot: Agent Workflow
+## Experience
 
-```mermaid
-flowchart LR
-    Q[Question] --> R[Classify and route by department]
-    R --> P[Retrieve from the department's Pinecone namespace]
-    P --> G{Is the evidence good enough?}
-    G -- Yes --> A[Final answer]
-    G -- No --> W[Rewrite query, bounded retries]
-    W --> P
-    W -. still insufficient .-> T[Tavily web search fallback]
-    T --> A
-```
+| Role | Organization | Period |
+|---|---|---|
+| **Intern, Information Technology** | Hindustan Petroleum Corporation Limited (HPCL), Chennai | Aug 2026 · 6 months |
 
-### Retrieval Evaluation
-
-| Project | Retrieval method | nDCG@5 | Evaluation set |
-|---|---|---|---|
-| **ResearchAI** | Dense + BM25 merged with RRF, then cross-encoder reranking | **0.807** | 17 manually graded questions |
-
-Measured with Precision@K, Recall@K, MRR, and nDCG.
 ---
 
-## 🚀 Featured Projects
+## Publication
 
-### 🏢 SupportPilot: Enterprise Agentic RAG Copilot
+**KEPChain-Enabled Blockchain Voting System for Secure Educational and Organizational Elections**
+Co-author · International Conference on Connected Intelligence for Industrial Applications (CI2A-2026), Akal University, 3-5 April 2026
 
-<a href="https://github.com/akhileshr24/SupportPilot"><img src="https://img.shields.io/badge/VIEW%20PROJECT-312E81?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/github/last-commit/akhileshr24/SupportPilot?style=for-the-badge&color=0891B2" />
+[![IEEE Xplore](https://img.shields.io/badge/View%20on-IEEE%20Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11577061)
 
-An enterprise knowledge assistant that answers internal support questions across **IT, HR, Finance, and Legal**.
+---
 
-```mermaid
-flowchart LR
-    A[Question] --> B[Department Router]
-    B --> C[Pinecone Namespace Retrieval]
-    C --> D{Evidence Good?}
-    D -- Yes --> F[Grounded Answer]
-    D -- No --> E[Bounded Query Rewrite]
-    E --> C
-    E -. fallback .-> G[Tavily Web Search]
-    G --> F
-```
+## Featured Projects
 
-- Stateful agent workflows with **LangGraph**
-- Department-aware classification and routing
-- Private document retrieval using **Pinecone namespaces**
+### SupportPilot: Enterprise Agentic RAG Copilot
+[![Repository](https://img.shields.io/badge/View%20Repository-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/SupportPilot)
+
+An enterprise knowledge assistant that answers internal support questions across IT, HR, Finance, and Legal departments.
+
+- Stateful agent workflows with LangGraph
+- Department-aware question classification and routing
+- Private document retrieval using Pinecone namespaces
 - Evidence grading and bounded query rewriting
-- **Tavily** web search fallback when internal evidence is weak
-- **FastAPI** backend with **Docker** packaging
+- Tavily web search fallback when internal evidence is insufficient
+- FastAPI backend with Docker packaging
 
-`Python` `FastAPI` `LangGraph` `Groq` `Pinecone` `Tavily` `Docker`
+**Stack:** Python, FastAPI, LangGraph, Groq, Pinecone, Tavily, Docker
 
 ---
 
-### 🔬 ResearchAI: Research Assistant & Hybrid RAG
+### ResearchAI: Research Assistant and Hybrid RAG
+[![Repository](https://img.shields.io/badge/View%20Repository-0E7490?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/researchAi)
 
-<a href="https://github.com/akhileshr24/researchAi"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0E7490?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/nDCG%405-0.807-16A34A?style=for-the-badge" />
+An AI research assistant combining document-grounded Q&A with web research and hybrid retrieval.
 
-An AI research assistant combining document-grounded Q&A, web research, and hybrid retrieval.
-
-- Dense retrieval with **Sentence Transformers + ChromaDB**
-- Sparse keyword retrieval with **BM25**
-- **Reciprocal Rank Fusion** to merge results
-- **Cross-encoder reranking** for context selection
+- Dense retrieval with Sentence Transformers and ChromaDB
+- Sparse keyword retrieval with BM25
+- Reciprocal Rank Fusion to merge retrieval results
+- Cross-encoder reranking for context selection
 - Source citations on document-grounded answers
-- Evaluation with Precision@K, Recall@K, MRR, and nDCG
+- Retrieval evaluation with Precision@K, Recall@K, MRR, and nDCG
 
-> 📈 **0.807 nDCG@5** with hybrid retrieval and cross-encoder reranking, on a manually graded 17-question evaluation set.
+**Result:** 0.807 nDCG@5 using hybrid retrieval with cross-encoder reranking, on a manually graded 17-question evaluation set.
 
-`Python` `FastAPI` `LangGraph` `ChromaDB` `BM25` `RRF` `Cross-Encoder`
+**Stack:** Python, FastAPI, LangGraph, ChromaDB, BM25, RRF, Cross-Encoder
 
 ---
 
-### 📚 PDF Chat: Document Intelligence
+### PDF Chat: Document Intelligence
+[![Repository](https://img.shields.io/badge/View%20Repository-6D28D9?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/pdf-chat)
 
-<a href="https://github.com/akhileshr24/pdf-chat"><img src="https://img.shields.io/badge/VIEW%20PROJECT-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-A PDF question-answering app that generates answers grounded in uploaded documents.
+A PDF question-answering application that generates responses grounded in uploaded documents.
 
 - PDF parsing and chunking
-- Dense retrieval with **Qdrant**
-- BM25 keyword search and hybrid retrieval
+- Dense retrieval with Qdrant, plus BM25 hybrid search
 - Cross-encoder reranking
-- **Groq**-powered answers with source citations and citation verification
+- Groq-powered answers with source citations and citation verification
 
-`Python` `FastAPI` `Qdrant` `BM25` `Sentence Transformers` `Groq`
+**Stack:** Python, FastAPI, Qdrant, BM25, Sentence Transformers, Groq
 
 ---
 
-### 💻 Qwen Coder Chat: AI Coding Assistant
+### Qwen Coder Chat: AI Coding Assistant
+[![Repository](https://img.shields.io/badge/View%20Repository-0369A1?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/qwen-coder-chat)
 
-<a href="https://github.com/akhileshr24/qwen-coder-chat"><img src="https://img.shields.io/badge/VIEW%20PROJECT-0369A1?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-An AI coding assistant using a hosted **Qwen2.5-Coder-3B** model through an OpenAI-compatible API.
+An AI coding assistant using a hosted Qwen2.5-Coder-3B model through an OpenAI-compatible API.
 
 - Code generation, debugging, explanation, and review
 - Streaming responses and conversation context handling
 - FastAPI backend with a JavaScript frontend
 - Backend-side API credential management
 
-`Python` `FastAPI` `JavaScript` `Qwen2.5-Coder`
+**Stack:** Python, FastAPI, JavaScript, Qwen2.5-Coder
 
 ---
 
-## 🎯 Currently
+## Education
 
-| | |
-|---|---|
-| 🔨 **Building** | Agentic RAG systems with LangGraph and production-style FastAPI backends |
-| 📚 **Learning** | Retrieval evaluation, agent design, PyTorch fundamentals |
-| 🌱 **Next** | Stronger evaluation, observability, and deployment for my RAG projects |
+| Degree | Institution | Years |
+|---|---|---|
+| **B.E. Computer Science and Engineering** | KCG College of Technology, Chennai | 2022 - 2026 |
 
 ---
 
-## 🤝 Let's Connect
+## Contact
 
 <div align="center">
 
-I'm open to **AI Engineer / AI Developer** internships and roles.
+I'm open to AI Engineer and AI Developer internships and roles.
 
-<a href="https://www.linkedin.com/in/akhilesh-r-a4aa86294/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/akhileshr24">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhilesh-r-a4aa86294/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akhileshr24)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akhileshr1004@gmail.com)
 
 <img src="./assets/footer.svg" width="100%" alt="" />
 
