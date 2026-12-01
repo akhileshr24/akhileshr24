@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Akhilesh R, AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A">
+        <animate attributeName="stop-color" values="#0F172A;#1E1B4B;#0F172A" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#312E81">
+        <animate attributeName="stop-color" values="#312E81;#0E7490;#312E81" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#0891B2">
+        <animate attributeName="stop-color" values="#0891B2;#312E81;#0891B2" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#A5F3FC"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#grid)"/>
+
+  <!-- Drifting glow -->
+  <circle cy="60" r="200" fill="url(#glow)">
+    <animate attributeName="cx" values="150;450;150" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="230" r="220" fill="url(#glow)">
+    <animate attributeName="cx" values="1050;750;1050" dur="14s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Rising particles -->
+  <circle cx="120" r="3" fill="#7DD3FC">
+    <animate attributeName="cy" values="300;-20" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="330" r="2" fill="#C4B5FD">
+    <animate attributeName="cy" values="300;-20" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="520" r="3" fill="#7DD3FC">
+    <animate attributeName="cy" values="300;-20" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" r="2" fill="#C4B5FD">
+    <animate attributeName="cy" values="300;-20" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" r="3" fill="#7DD3FC">
+    <animate attributeName="cy" values="300;-20" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1100" r="2" fill="#C4B5FD">
+    <animate attributeName="cy" values="300;-20" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Name -->
+  <text x="600" y="125" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="8" fill="url(#title)">AKHILESH R</text>
+
+  <!-- Underline grows from center -->
+  <rect y="145" height="3" rx="1.5" fill="#38BDF8">
+    <animate attributeName="x" values="600;450;450" keyTimes="0;0.4;1" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="0;300;300" keyTimes="0;0.4;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Rotating subtitle -->
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="22" fill="#7DD3FC" text-anchor="middle">
+    <text x="600" y="195" opacity="0">AI Engineer
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.2;0.25;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="195" opacity="0">Building LLM-powered applications
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.2;0.25;1" dur="12s" begin="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="195" opacity="0">Engineering RAG and hybrid retrieval
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.2;0.25;1" dur="12s" begin="6s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="195" opacity="0">Agent workflows with LangGraph
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.2;0.25;1" dur="12s" begin="9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <text x="600" y="245" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.55">LLM  •  RAG  •  AGENTS  •  BACKEND</text>
+</svg>
