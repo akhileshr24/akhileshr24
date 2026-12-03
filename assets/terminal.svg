@@ -1,3 +1,4 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-label="Terminal overview of Akhilesh R: AI engineering portfolio">
   <defs>
     <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
@@ -58,7 +59,10 @@
       <animate attributeName="x" values="34;34;156;156" keyTimes="0;0.3125;0.3583;1" dur="24s" repeatCount="indefinite"/>
       <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.3125;0.3603;1" dur="24s" repeatCount="indefinite"/>
     </rect>
-    <text x="34" y="276" opacity="0"><tspan fill="#A78BFA">SupportPilot</tspan><tspan fill="#38BDF8" dx="28">ResearchAI</tspan><tspan fill="#34D399" dx="28">pdf-chat</tspan><tspan fill="#FBBF24" dx="28">qwen-coder-chat</tspan>
+    <text x="34" y="276" opacity="0">
+      <a href="https://github.com/akhileshr24/intelligent-it-support" target="_blank">
+        <tspan fill="#A78BFA">intelligent-it-support</tspan>
+      </a><tspan fill="#38BDF8" dx="28">ResearchAI</tspan><tspan fill="#34D399" dx="28">pdf-chat</tspan><tspan fill="#FBBF24" dx="28">qwen-coder-chat</tspan>
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3708;0.3828;1" dur="24s" repeatCount="indefinite"/>
     </text>
 
@@ -78,7 +82,7 @@
       <animate attributeName="x" values="34;34;206;206" keyTimes="0;0.6042;0.6667;1" dur="24s" repeatCount="indefinite"/>
       <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.6042;0.6687;1" dur="24s" repeatCount="indefinite"/>
     </rect>
-    <text x="34" y="384" fill="#CBD5E1" opacity="0">IT Intern · HPCL (PM Internship Scheme) · Aug 2026 · 6 months
+    <text x="34" y="384" fill="#CBD5E1" opacity="0">IT Intern · HPCL · Aug 2026 · Present
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.6792;0.6912;1" dur="24s" repeatCount="indefinite"/>
     </text>
 
@@ -93,7 +97,7 @@
       <circle cx="40" cy="433" r="5" fill="#34D399">
         <animate attributeName="r" values="4;6;4" dur="1.6s" repeatCount="indefinite"/>
       </circle>
-      <text x="54" y="438" fill="#34D399">Open to internships and roles</text>
+      <text x="54" y="438" fill="#34D399">Open to Junior GenAI &amp; Python Backend Roles</text>
     </g>
 
     <!-- Idle prompt -->
