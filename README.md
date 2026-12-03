@@ -22,11 +22,11 @@
 
 **FEATURED SOLUTION**
 
-**SupportPilot**
+**Intelligent IT Support**
 
-Enterprise agentic RAG copilot answering internal support questions across IT, HR, Finance, and Legal
+Multi-department agentic support assistant with department-isolated RAG, live chat, and automatic ticket escalation
 
-[![View project](https://img.shields.io/badge/View%20Project-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/SupportPilot)
+[![View project](https://img.shields.io/badge/View%20Project-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/intelligent-it-support)
 
 </td>
 <td align="center" width="33%" valign="top">
@@ -46,7 +46,7 @@ Co-author of the KEPChain blockchain voting system paper, presented at CI2A-2026
 
 **IT Intern, HPCL**
 
-PM Internship Scheme, Hindustan Petroleum Corporation Limited, Chennai
+Hindustan Petroleum Corporation Limited, Chennai
 
 ![Aug 2026](https://img.shields.io/badge/Aug%202026-6%20months-0D9488?style=flat-square)
 
@@ -107,19 +107,20 @@ Co-author · International Conference on Connected Intelligence for Industrial A
 
 ## Featured Projects
 
-### SupportPilot: Enterprise Agentic RAG Copilot
-[![Repository](https://img.shields.io/badge/View%20Repository-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/SupportPilot)
+### Intelligent IT Support: Multi-Department Agentic RAG
+[![Repository](https://img.shields.io/badge/View%20Repository-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/akhileshr24/intelligent-it-support)
 
-An enterprise knowledge assistant that answers internal support questions across IT, HR, Finance, and Legal departments.
+A full-stack support assistant for IT, HR, Finance, and Legal queries. It combines department-isolated document retrieval, a LangGraph workflow, live streaming chat, and automatic support-ticket escalation when reliable evidence is unavailable.
 
-- Stateful agent workflows with LangGraph
-- Department-aware question classification and routing
-- Private document retrieval using Pinecone namespaces
-- Evidence grading and bounded query rewriting
-- Tavily web search fallback when internal evidence is insufficient
-- FastAPI backend with Docker packaging
+- Separate Pinecone namespaces for IT, HR, Finance, and Legal
+- Local 384-dimensional FastEmbed embeddings using BGE-small
+- LangGraph workflow with clarification, relevance grading, and bounded query rewriting
+- Tavily web search is restricted to IT fallback; other departments escalate to tickets
+- SQLite-backed support tickets with status and resolution history
+- React + Vite frontend and FastAPI backend with server-sent event (SSE) chat updates
+- Admin-only document upload and knowledge-base management
 
-**Stack:** Python, FastAPI, LangGraph, Groq, Pinecone, Tavily, Docker
+**Stack:** Python 3.12+, FastAPI, React, TypeScript, Tailwind CSS, LangGraph, Groq, Pinecone, FastEmbed, Tavily, SQLite
 
 ---
 
